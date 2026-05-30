@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: hospital-management
+  datasource:
+    url: jdbc:postgresql://localhost:5432/hospital?createDatabaseIfNotExist=true
+    username: "ally"
+    password:
+
+  jpa:
+    show-sql: true
